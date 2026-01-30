@@ -549,7 +549,6 @@ DOMAIN-SUFFIX,fast.com,PROXY
 DOMAIN-SUFFIX,nflxvideo.net,PROXY
 DOMAIN-SUFFIX,linkedin.com,PROXY
 DOMAIN-SUFFIX,licdn.com,PROXY
-DOMAIN-SUFFIX,www.test,PROXY
 # SoundCloud
 DOMAIN-SUFFIX,soundcloud.com,PROXY
 DOMAIN-SUFFIX,sndcdn.com,PROXY
